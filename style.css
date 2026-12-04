@@ -1,5 +1,34 @@
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Georgia, 'Times New Roman', Times, serif, sans-serif;
+  max-width: 650px;
+  margin: 0 auto;
+  background-color: hsl(25, 100%, 84%);
+  color: hsl(25, 100%, 5%)
+}
+.content{
+  background-color: hsl(25, 100%, 95%);
+  padding: 25px;
+}
+h1,h2,h3{
+  color: hsl(25, 100%, 15%);
+}
+h2{
+  border-bottom: 2px solid hsl(25, 100%, 65%);
+  padding: 5px;
+  color: hsl(25, 100%, 15%)
+}
+h3{
+  margin-bottom: -10px;
+}
+a.home{
+  background-color: hsl(25, 100%, 15%);
+  font-size: 16px;
+  color: hsl(25, 100%, 85%);
+  padding: 10px 20px;
+  margin: 20px 0px;
+}
+li a{
+  color: hsl(25, 100%, 5%)
 }
 /*
 .para,
